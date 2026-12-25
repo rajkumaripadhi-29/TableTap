@@ -336,14 +336,14 @@ Frontend: `http://localhost:5173`
 
 ---
 
-## AI-Assisted Development Experience
+## 11. AI-Assisted Development Experience
 
 - **Planning:** Used AI assistance to understand the MERN architecture and plan application features.
 - **Debugging:** Used AI to investigate errors, understand backend issues and improve the implementation.
 - **Code Improvement:** Occasionally used AI suggestions to improve code readability and refine existing functionality.
 ---
 
-## 14. Code0 VS Code Extension Usage
+## 12. Code0 VS Code Extension Usage
 
 ### Task 1: Exploring Repository History Using Git Tree
 - **What Code0 helped with:** Used the Git Tree feature to visualize the repository's commit history, branches and file changes.
@@ -362,7 +362,7 @@ Frontend: `http://localhost:5173`
 
 ---
 
-## 11. Future Enhancements
+## 13. Future Enhancements
 
 The following features can be considered for future development of TableTap:
 
