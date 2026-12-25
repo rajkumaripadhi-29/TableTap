@@ -294,7 +294,7 @@ Frontend: `http://localhost:5173`
 **API Health Check:** `http://localhost:5000/api/health`
 ---
 
-## 11. Application Screenshots
+## 9. Application Screenshots
 
 ### Landing and Authentication
 
@@ -330,7 +330,7 @@ Frontend: `http://localhost:5173`
 
 ---
 
-## 12. Demo Video
+## 10. Demo Video
 
 - **Walkthrough Video:** [Watch the TableTap demo](https://drive.google.com/file/d/1RgUaEvZayJzNLVGkcSG1glHFF5mljPGv/view?usp=sharing)
 
@@ -362,7 +362,7 @@ Frontend: `http://localhost:5173`
 
 ---
 
-## 15. Future Enhancements
+## 11. Future Enhancements
 
 The following features can be considered for future development of TableTap:
 
